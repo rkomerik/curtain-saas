@@ -2,7 +2,7 @@ namespace CurtainSaaS.Infrastructure.Authentication;
 
 public class JwtOptions
 {
-    public const string SectionName = "Jwt";
+    public const string SectionName = "JwtOptions";
 
     public string Issuer { get; set; } = string.Empty;
 

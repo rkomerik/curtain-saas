@@ -2,7 +2,7 @@ namespace CurtainSaaS.Infrastructure.Services;
 
 public class S3Options
 {
-    public const string SectionName = "S3";
+    public const string SectionName = "S3Options";
 
     public string Endpoint { get; set; } = string.Empty;
 
